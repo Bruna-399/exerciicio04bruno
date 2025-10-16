@@ -1,0 +1,18 @@
+
+namespace estudocsharp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("digite o fim: ");
+            int fim = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("digite o início: ");
+            int inicio = int.Parse(Console.ReadLine());
+
+            for(int i = fim; i >= inicio; i--)
+                Console.WriteLine(i);
+        }
+    }
+}

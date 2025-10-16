@@ -1,0 +1,15 @@
+
+namespace estudocsharp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("digite um número: ");
+            int n = int.Parse(Console.ReadLine());
+
+            for(int i = 1; i <= n; i++)
+                Console.WriteLine(i);
+        }
+    }
+}

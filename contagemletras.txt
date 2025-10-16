@@ -1,0 +1,24 @@
+
+namespace estudocsharp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("digite uma frase: ");
+            string frase = Console.ReadLine();
+
+            int count = 1;
+            foreach(char c in frase)
+            {
+                if(c == ' ')
+                    Console.WriteLine("espaço");
+                else
+                {
+                    Console.WriteLine($"letra {count} = {c}");
+                    count++;
+                }
+            }
+        }
+    }
+}

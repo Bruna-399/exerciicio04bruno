@@ -1,0 +1,15 @@
+
+namespace estudocsharp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("digite uma frase: ");
+            string frase = Console.ReadLine();
+
+            foreach(char c in frase)
+                Console.WriteLine(c);
+        }
+    }
+}
